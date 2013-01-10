@@ -11,10 +11,10 @@
 * upgrade to Juzu 0.6.0-beta8
 
 ## 0.4
-# Fluid App support
-# Status from Chat app
-# New design for Standalone mode
-# Support for eXo Social avatars
+* Fluid App support
+* Status from Chat app
+* New design for Standalone mode
+* Support for eXo Social avatars
 
 ## 0.3
 * Slow DB Mode (compatibility with MongoHQ)
