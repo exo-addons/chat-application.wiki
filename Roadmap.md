@@ -6,19 +6,33 @@
 
 ## 0.5 
 * Responsive Layout (iPhone webapp)
+* from CSS to Less
+* Re-design Ajax call without js hack in templates
+* upgrade to Juzu 0.6.0-beta8
 
 ## 0.4
-* Status: change your status;
-* Space discussions: talk to any connected user or chat with people from your Spaces;
-* Favorites: make users or Spaces your favorites;
+# Fluid App support
+# Status from Chat app
+# New design for Standalone mode
+# Support for eXo Social avatars
 
 ## 0.3
+* Slow DB Mode (compatibility with MongoHQ)
+* New Beautifiers : google, wolfram and languages (java, html, js and css)
+* Search in Messages
+* Help
+
+## 0.2
+* Clean Copy/Paste
+* Asynchronous Login Process
+
+## 0.1
+* Status: change your status
+* Favorites: make users or Spaces your favorites
+* Space discussions: talk to any connected user or chat with people from your Spaces;
 * Notifications: be notified if someone talks to you;
 * Filters: quickly filter on users or Spaces;
 * Beautifier: a clean and easy way to read messages; simple to copy/paste text;
-
-## 0.2
-* Auto recovery: detects automatically if your session has ended or if the Chat server is down.
-
-## 0.1
 * Multi Server mode
+* MongoDB Integration
+* Auto recovery: detects automatically if your session has ended or if the Chat server is down.
