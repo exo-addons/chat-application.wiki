@@ -4,6 +4,7 @@
 ## Next 0.6
 * Public Mode
 * Gravatar Support for Public mode
+* Retina Display Compliant
 
 ## 0.5 
 * Responsive Layout (iPhone webapp)
