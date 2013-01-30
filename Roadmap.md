@@ -1,9 +1,15 @@
 ## 1.0
 * Document DnD to user or space
 
+## 0.8
+* Rooms Management
+
+## 0.7
+* Public Portlet for Website Support Mode
+
 ## Next 0.6
-* Public Mode
-* Gravatar Support for Public mode
+* Public Demo Mode
+* Gravatar Support for Public Demo mode
 * Retina Display Compliant
 
 ## 0.5 
