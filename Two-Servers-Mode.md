@@ -1,3 +1,5 @@
+To be sure, the Chat will never interfere with eXo Platform, you can install it on a separated server. It's of course the recommended configuration.
+
 Step 1 :  Build 
 ----------------
 
