@@ -4,13 +4,14 @@
 ## 0.8
 * Rooms Management
 
-## 0.7
+## Next 0.7
 * Public Portlet for Website Support Mode
 
-## Next 0.6
+## 0.6
 * Public Demo Mode
 * Gravatar Support for Public Demo mode
 * Retina Display Compliant
+* i18n : English and French
 
 ## 0.5 
 * Responsive Layout (iPhone webapp)
