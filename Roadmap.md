@@ -1,5 +1,6 @@
 ## 1.0
 * Document DnD to user or space
+* Messages portlet
 
 ## 0.8
 * Rooms Management
