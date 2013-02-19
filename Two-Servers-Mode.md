@@ -118,7 +118,7 @@ Step 5b : For Windows 2008 r2 servers
 
 This is a feedback from the Community :
 On windows, you should also :
-- Add "Header set Access-Control-Allow-Origin "http://www.localhost.com" in your httpd.conf file
+- Add "Header set Access-Control-Allow-Origin www.localhost.com" in your httpd.conf file
 - Check your firewall rules (open 80 and 8280 port)
 
 
