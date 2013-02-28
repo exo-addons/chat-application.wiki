@@ -1,12 +1,15 @@
 ## 1.0
 * Document DnD to user or space
-* Messages portlet
+* Rooms Management
 
 ## 0.8
-* Rooms Management
+* Messages portlet
 
 ## Next 0.7
 * Public Portlet for Website Support Mode
+* Notifications Cleanup Scheduler
+* IE8 Compliant
+* Simple Statistics Application
 
 ## 0.6
 * Public Demo Mode
