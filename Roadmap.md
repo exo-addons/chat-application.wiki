@@ -6,10 +6,11 @@
 * Messages portlet
 
 ## Next 0.7
-* Public Portlet for Website Support Mode
+* Website Support Mode
 * Notifications Cleanup Scheduler
 * IE8 Compliant
 * Simple Statistics Application
+* Dynamic Ordering on new Notifications
 
 ## 0.6
 * Public Demo Mode
