@@ -12,7 +12,7 @@ Clone the chat repo :
     git clone https://github.com/exo-addons/chat-application.git
     cd chat-application
 
-or download the last tag [v0.4](https://github.com/exo-addons/chat-application/tags)
+or download the last tag [v0.6](https://github.com/exo-addons/chat-application/tags)
 
     unzip chat-application-XXX.zip
     cd chat-application-XXX
@@ -70,7 +70,7 @@ Step 3 : Deploy
 It's important to note that eXo Platform 4 will be released very soon and will support Servlet 3.0 (thus, the last releases of Juzu Servlet Mode).
 Until then, in order to run Chat application with eXo Platform 3.5, there's no other choices than the Two servers configuration.**
 
-Prerequisite : install [eXo Platform 3.5 Tomcat bundle](http://www.exoplatform.com/company/en/download-exo-platform) and rename it `tomcat/`
+Prerequisite : install [eXo Platform 4](http://www.exoplatform.com/company/en/download-exo-platform) and rename it `tomcat/`
 
     cp data/chat.properties tomcat/conf/
     cp server/target/chatServer.war tomcat/webapps/
@@ -85,10 +85,10 @@ Use eXo start script :
     ./start_eXo.sh
 
 
-Now, point your browser to [http://localhost:8080/portal/intranet/](http://localhost:8080/portal/intranet/) and login with `john/gtn`
+Now, point your browser to [http://localhost:8080/portal/](http://localhost:8080/portal/) and login with `john/gtn`
 
 
-You will then 2 new applications you can find in the Applications section.
+You will then have 2 new applications you can find in the Administration > Applications section.
 
 Upcoming
 ------------
