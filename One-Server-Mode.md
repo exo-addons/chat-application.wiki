@@ -50,10 +50,18 @@ then configure your chat.properties file like :
     dbAuthentication=false
     dbUser=admin
     dbPassword=pass
-
-    chatServerUrl=http://localhost:8080/chatServer
+    chatServerUrl=/chatServer
     chatPortalPage=/portal/intranet/chat
-
+    chatIntervalNotif=3000
+    chatIntervalChat=3000
+    chatIntervalSession=60000
+    chatIntervalStatus=15000
+    chatIntervalUsers=5000
+    chatPassPhrase=chat
+    chatCronNotifCleanup=0 0/60 * * * ?
+    publicMode=true
+    publicAdminGroup=/platform/administrators
+    weemoKey=your-key-here
 
 Step 3 : Deploy 
 ---------------
@@ -65,7 +73,6 @@ Until then, in order to run Chat application with eXo Platform 3.5, there's no o
 Prerequisite : install [eXo Platform 3.5 Tomcat bundle](http://www.exoplatform.com/company/en/download-exo-platform) and rename it `tomcat/`
 
     cp data/chat.properties tomcat/conf/
-    cp server/target/chatServer.jar tomcat/lib/
     cp server/target/chatServer.war tomcat/webapps/
     cp application/target/chat.war tomcat/webapps/
 
@@ -87,4 +94,3 @@ Upcoming
 ------------
 
 An eXo extension will be provided soon as a starter kit to auto-deploy the apps in eXo.
-
