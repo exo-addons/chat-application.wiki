@@ -6,6 +6,9 @@
 * Messages portlet
 
 ## Next 0.7
+* Compatible with eXo Platform 4
+* New eXo Platform 4 Design
+* Video Conferencing and Screen Sharing via Weemo Integration
 * Website Support Mode
 * Notifications Cleanup Scheduler
 * IE8 Compliant
