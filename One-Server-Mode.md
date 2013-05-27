@@ -7,12 +7,12 @@ Prerequisite : install [Maven 3](http://maven.apache.org/download.html).
 
 Step 1b : Source
 -------------
-Clone the chat repo :
+Clone the chat repo (compatible with eXo Platform 4) :
 
     git clone https://github.com/exo-addons/chat-application.git
     cd chat-application
 
-or download the last tag [v0.6](https://github.com/exo-addons/chat-application/tags)
+or download the last tag [v0.6](https://github.com/exo-addons/chat-application/tags) (old version compatible with eXo Platform 3.5)
 
     unzip chat-application-XXX.zip
     cd chat-application-XXX
@@ -57,26 +57,44 @@ then configure your chat.properties file like :
     chatIntervalSession=60000
     chatIntervalStatus=15000
     chatIntervalUsers=5000
-    chatPassPhrase=chat
+    chatPassPhrase=your-passphrase-here
     chatCronNotifCleanup=0 0/60 * * * ?
     publicMode=true
     publicAdminGroup=/platform/administrators
     weemoKey=your-key-here
 
-Step 3 : Deploy 
----------------
+**Important : don't forget to change the passphrase (chatPassPhrase) !**
 
-** DISCLAIMER : JuzuWeb 0.6 uses other 3.0+ methods. I guess it won't be possible to use Juzu with eXo Platform 3.5 in Servlet Mode anymore (only Portlet mode, the most important one will continue to work).
-It's important to note that eXo Platform 4 will be released very soon and will support Servlet 3.0 (thus, the last releases of Juzu Servlet Mode).
-Until then, in order to run Chat application with eXo Platform 3.5, there's no other choices than the Two servers configuration.**
+Step 3 : Dry Run eXo Platform 4
+------------
 
 Prerequisite : install [eXo Platform 4](http://www.exoplatform.com/company/en/download-exo-platform) and rename it `tomcat/`
+
+Use eXo start script :
+
+    cd tomcat 
+    ./start_eXo.sh
+
+
+Now, point your browser to [http://localhost:8080/portal/](http://localhost:8080/portal/) and create your administrator account.
+
+    cd tomcat 
+    ./stop_eXo.sh   #or CTRL+C in your terminal
+
+
+Step 4 : Deploy 
+---------------
+
+** DISCLAIMER : JuzuWeb 0.6.0 uses other Servlet 3.0+ methods. It's not possible to use Juzu with eXo Platform 3.5 in Servlet Mode anymore (only Portlet mode, the most important one will continue to work).
+eXo Platform 4 supports Servlet 3.0 and is fully compliant with the last Chat release.**
 
     cp data/chat.properties tomcat/conf/
     cp server/target/chatServer.war tomcat/webapps/
     cp application/target/chat.war tomcat/webapps/
+    cp config/target/chat-extension-config-XXX.jar tomcat/lib/
+    cp extension/target/chat-extension.war tomcat/webapps/
 
-Step 4 : Run
+Step 5 : Run with Chat
 ------------
 
 Use eXo start script :
@@ -85,12 +103,6 @@ Use eXo start script :
     ./start_eXo.sh
 
 
-Now, point your browser to [http://localhost:8080/portal/](http://localhost:8080/portal/) and login with `john/gtn`
+Now, point your browser to [http://localhost:8080/portal/](http://localhost:8080/portal/) and login with your administrator.
 
-
-You will then have 2 new applications you can find in the Administration > Applications section.
-
-Upcoming
-------------
-
-An eXo extension will be provided soon as a starter kit to auto-deploy the apps in eXo.
+You should have a new entry for the Chat in the Left Menu.
