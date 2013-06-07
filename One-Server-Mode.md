@@ -94,6 +94,9 @@ eXo Platform 4 supports Servlet 3.0 and is fully compliant with the last Chat re
     cp config/target/chat-extension-config-XXX.jar tomcat/lib/
     cp extension/target/chat-extension.war tomcat/webapps/
 
+Note : XXX in the jar stands for its version (i.e. 0.7.0 or 0.7.0-SNAPSHOT).
+There's also a source jar (chat-extension-config-XXX-sources.jar). This jar can be ignored.
+
 Step 5 : Run with Chat
 ------------
 
