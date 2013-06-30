@@ -8,12 +8,15 @@
 ## Next 0.7
 * Compatible with eXo Platform 4
 * New eXo Platform 4 Design
-* Video Conferencing and Screen Sharing via Weemo Integration
+* Video Conferencing and Screen Sharing thru Weemo Integration
 * Website Support Mode
 * Notifications Cleanup Scheduler
 * IE8 Compliant
 * Simple Statistics Application
 * Dynamic Ordering on new Notifications
+* Notifications total by filter
+* 50 images to 2 sprites for better rendering (new Emoticons)
+* Export as text command (/export)
 
 ## 0.6
 * Public Demo Mode
