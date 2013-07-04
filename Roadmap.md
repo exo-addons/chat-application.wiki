@@ -17,6 +17,8 @@
 * Notifications total by filter
 * 50 images to 2 sprites for better rendering (new Emoticons)
 * Export as text command (/export)
+* Quote existing message
+* Delete existing message
 
 ## 0.6
 * Public Demo Mode
