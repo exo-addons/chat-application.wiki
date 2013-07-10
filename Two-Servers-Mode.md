@@ -12,6 +12,19 @@ then build the project with maven :
 
     mvn clean install
 
+If you have a problem of dependency during the building, try adding eXo Mirror in your Maven settings :
+<pre><code>
+     &lt;mirrors&gt;
+        &lt;mirror&gt;
+          &lt;id&gt;exo-central-server&lt;/id&gt;
+          &lt;name&gt;eXo Central Server&lt;/name&gt;
+          &lt;url&gt;http://repository.exoplatform.org/public/&lt;/url&gt;
+          &lt;mirrorOf&gt;central&lt;/mirrorOf&gt;
+        &lt;/mirror&gt;
+      &lt;/mirrors&gt;
+</code></pre>
+
+
 Step 2 :  Configure MongoDB Server
 ----------------
 
@@ -24,11 +37,21 @@ then configure your chat.properties file like :
     dbAuthentication=false
     dbUser=admin
     dbPassword=pass
-
     chatServerUrl=http://localhost:8888/chatServer
     chatPortalPage=/portal/intranet/chat
+    chatIntervalNotif=3000
+    chatIntervalChat=3000
+    chatIntervalSession=60000
+    chatIntervalStatus=15000
+    chatIntervalUsers=5000
+    chatPassPhrase=your-passphrase-here
+    chatCronNotifCleanup=0 0/60 * * * ?
+    publicMode=true
+    publicAdminGroup=/platform/administrators
 
 You can notice here, we call Chat Server on port 8888.
+
+**Important : don't forget to change the passphrase (chatPassPhrase) !**
 
 
 Step 3 : Configure Chat Server on Tomcat
@@ -67,7 +90,24 @@ Step 3c : Run
 Step 4 : Deploy Chat Application
 ---------------
 
-Step 4a : Deploy
+Step 4a : Dry Run eXo Platform 4
+------------
+
+Prerequisite : install [eXo Platform 4](http://www.exoplatform.com/company/en/download-exo-platform) and rename it `tomcat/`
+
+Use eXo start script :
+
+    cd tomcat 
+    ./start_eXo.sh
+
+
+Now, point your browser to [http://localhost:8080/portal/](http://localhost:8080/portal/) and create your administrator account.
+
+    cd tomcat 
+    ./stop_eXo.sh   #or CTRL+C in your terminal
+
+
+Step 4b : Deploy
 -------------
 
 Prerequisite : install [eXo Platform 4 Tomcat bundle](http://www.exoplatform.com/company/en/download-exo-platform) and rename it `tomcat/`
@@ -80,7 +120,7 @@ Prerequisite : install [eXo Platform 4 Tomcat bundle](http://www.exoplatform.com
 Note : XXX in the jar stands for its version (i.e. 0.7.0 or 0.7.0-SNAPSHOT).
 There's also a source jar (chat-extension-config-XXX-sources.jar). This jar can be ignored.
 
-Step 4b : Run
+Step 4c : Run
 -------------
 
 Use eXo start script :
