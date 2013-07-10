@@ -55,7 +55,7 @@ Step 3b : Deploy
 -------------
 
     cp data/chat.properties chat-server/conf/
-    cp server/target/chatServer.war chat-server/webapps/
+    cp server-standalone/target/chatServer.war chat-server/webapps/
 
 Step 3c : Run
 -------------
@@ -70,11 +70,15 @@ Step 4 : Deploy Chat Application
 Step 4a : Deploy
 -------------
 
-Prerequisite : install [eXo Platform 3.5 Tomcat bundle](http://www.exoplatform.com/company/en/download-exo-platform) and rename it `tomcat/`
+Prerequisite : install [eXo Platform 4 Tomcat bundle](http://www.exoplatform.com/company/en/download-exo-platform) and rename it `tomcat/`
 
     cp data/chat.properties tomcat/conf/
-    cp server/target/chatServer.jar tomcat/lib/
+    cp exo-addons-chat-extension-config/target/exo-addons-chat-extension-config-0.7.0.jar tomcat/lib/
     cp application/target/chat.war tomcat/webapps/
+    cp exo-addons-chat-extension/target/chat-extension.war tomcat/webapps/
+
+Note : XXX in the jar stands for its version (i.e. 0.7.0 or 0.7.0-SNAPSHOT).
+There's also a source jar (chat-extension-config-XXX-sources.jar). This jar can be ignored.
 
 Step 4b : Run
 -------------
@@ -126,7 +130,6 @@ On windows, you should also :
 Step 6 : Login
 ---------------
 
-Now, point your browser to [http://localhost:8888/portal/intranet/](http://localhost:8888/portal/intranet/) and login with `john/gtn`
+Now, point your browser to [http://localhost:8888/portal/intranet/](http://localhost:8888/portal/intranet/) and login with your administrator
 
-
-You will then 2 new applications you can find in the Applications section.
+You should have a new entry for the Chat in the Left Menu.
