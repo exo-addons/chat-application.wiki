@@ -1,9 +1,12 @@
 ## 1.0
-* Document DnD to user or space
-* Rooms Management
+* Meeting session (chat and save meeting discussion to wiki)
+* Space view (limited to current space)
+
+## 0.9
+* Quick Actions (create an event, create a task, DnD files)
 
 ## 0.8
-* Messages portlet
+* Rooms Management
 
 ## Next 0.7
 * Compatible with eXo Platform 4
