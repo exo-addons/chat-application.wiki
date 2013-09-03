@@ -15,3 +15,8 @@ Two Tomcat Servers mode
 ----------------
 
 Jump to Wiki Install Page : [Two Servers Mode](https://github.com/exo-addons/chat-application/wiki/Two-Servers-Mode)
+
+Configuration File
+----------------
+
+Jump to Wiki Configuration Page : [Configuration](https://github.com/exo-addons/chat-application/wiki/Configuration)
