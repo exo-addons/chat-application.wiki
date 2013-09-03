@@ -184,3 +184,37 @@ Default value : _exo_
 Password used for SMTP Authentication
 
 Default value : EMPTY
+
+# How to change default values
+
+## Properties file
+
+you can copy a _chat.properties_ file into _tomcat/conf/_.
+Each property will override default values.
+Example :
+    dbServerHost=localhost
+    dbServerPort=27017
+    dbName=chat
+    dbAuthentication=false
+    dbUser=admin
+    dbPassword=pass
+    chatServerUrl=/chatServer
+    chatPortalPage=/portal/intranet/chat
+    chatIntervalNotif=3000
+    chatIntervalChat=3000
+    chatIntervalSession=60000
+    chatIntervalStatus=15000
+    chatIntervalUsers=5000
+    chatPassPhrase=your-passphrase-here
+    chatCronNotifCleanup=0 0/60 * * * ?
+    publicMode=true
+    publicAdminGroup=/platform/administrators
+    weemoKey=your-key-here
+
+## System properties
+You can also use System properties when starting tomcat.
+In this case, you will use a prefix "_chat._".
+
+To override the DB name for example you can use :
+-Dchat.dbName=chatProd
+
