@@ -193,40 +193,63 @@ you can copy a _chat.properties_ file into _tomcat/conf/_.
 Each property will override default values.
 Example :
 > servicesImplementation=mongo
+
 > weemoKey=---
-> 
+
 > dbServerType=mongo
+
 > dbServerHost=127.0.0.1
+
 > dbServerPort=27017
+
 > dbName=chat
+
 > dbAuthentication=false
+
 > dbUser=admin
+
 > dbPassword=pass
-> 
+
 > chatServerBase=localhost
+
 > chatServerUrl=/chatServer
+
 > chatPortalPage=/portal/intranet/chat
-> 
+
 > chatIntervalNotif=3000
+
 > chatIntervalChat=3000
+
 > chatIntervalSession=60000
+
 > chatIntervalStatus=15000
+
 > chatIntervalUsers=5000
-> 
+
 > chatPassPhrase=chat
+
 > chatCronNotifCleanup=0 0/60 * * * ?
+
 > publicMode=false
+
 > publicAdminGroup=/platform/administrators
+
 > teamAdminGroup=/platform/users
-> 
+
 > chatTokenValidity=25000
+
 > chatReadDays=30
+
 > chatReadTotalJson=200
+
 > chatReadTotalTxt=2000
-> 
+
 > mailHost=smtp.gmail.com
+
 > mailPort=587
+
 > mailUser=exo
+
 > mailPassword=---
 
 
