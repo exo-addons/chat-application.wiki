@@ -1,11 +1,27 @@
 eXo Chat can be configured with properties file or system properties.
 
-## Available Properties
+# Available Properties
+
+## Services
 
 ### servicesImplementation
 2 possible services implementations : **mongo** or **jcr** (jcr implementation is available as demo mode only, it can't be used in Production)
 
 Default value : _mongo_
+
+### weemoKey
+Weemo gives access to Video conferencing and screen sharing features. A key is needed.
+If empty, Video conferencing is deactivated.
+
+Default value : EMPTY
+
+
+
+
+
+
+
+## MongoDB
 
 ### dbServerType
 If using MongoDB, you can set **mongo** db or an **embed**
@@ -42,6 +58,13 @@ If authentication, database password
 
 Default value : EMPTY
 
+
+
+
+
+
+## Chat Server
+
 ### chatServerBase
 Base URL of the Chat Server. Chat server can run on a dedicated server.
 
@@ -56,6 +79,55 @@ Default value : _/chatServer_
 Page where is installed eXo Chat
 
 Default value : _/portal/intranet/chat_
+
+### chatCronNotifCleanup
+Cron job value to clean read notifications
+
+Default value : _0 0/60 * * * ?_
+
+### publicAdminGroup
+eXo group who will answer to Public discussions
+
+Default value : _/platform/administrators_
+
+### teamAdminGroup
+eXo group who can create Teams
+
+Default value : _/platform/administrators_
+
+### chatPassPhrase
+Secret passphrase to access Rest services
+
+Default value : _chat_
+
+### publicMode
+Public mode allows to have unauthenticated discussions in the Chat with a Support team
+
+Default value : _false_
+
+### chatReadDays
+When getting message from a room. How many days in the past should we go.
+
+Default value : _30_
+
+### chatReadTotalJson
+How many messages can we get in the Chat room?
+
+Default value : _200_
+
+### chatReadTotalTxt
+How many messages can we export in the Chat room?
+
+Default value : _2000_
+
+
+
+
+
+
+
+
+## Chat Client updates
 
 ### chatIntervalChat
 Interval to refresh Chat messages in milliseconds
@@ -82,56 +154,16 @@ Interval to refresh Users list in milliseconds
 
 Default value : _5000_
 
-### chatPassPhrase
-Secret passphrase to access Rest services
-
-Default value : _chat_
-
-### chatCronNotifCleanup
-Cron job value to clean read notifications
-
-Default value : _0 0/60 * * * ?_
-
-### publicMode
-Public mode allows to have unauthenticated discussions in the Chat with a Support team
-
-Default value : _false_
-
-### publicAdminGroup
-eXo group who will answer to Public discussions
-
-Default value : _/platform/administrators_
-
-### teamAdminGroup
-eXo group who can create Teams
-
-Default value : _/platform/administrators_
-
-### weemoKey
-Weemo gives access to Video conferencing and screen sharing features. A key is needed.
-If empty, Video conferencing is deactivated.
-
-Default value : EMPTY
-
 ### chatTokenValidity
 Time after which a token won't be valid. A use will then be considered _offline_
 
 Default value : _25000_
 
-### chatReadDays
-When getting message from a room. How many days in the past should we go.
 
-Default value : _30_
 
-### chatReadTotalJson
-How many messages can we get in the Chat room?
 
-Default value : _200_
 
-### chatReadTotalTxt
-How many messages can we export in the Chat room?
-
-Default value : _2000_
+## SMTP Mail Server
 
 ### mailHost
 For report support in Meeting notes, Host of the SMTP Mail Server.
