@@ -67,8 +67,11 @@ Default value : EMPTY
 
 ### chatServerBase
 Base URL of the Chat Server. Chat server can run on a dedicated server.
+Base URL must use a format like : _http://127.0.0.1:8080_
 
-Default value : _http://127.0.0.1:8080_
+If empty, eXo Chat will use the Client server as the Chat Server BaseURL. Thus, this automatic mode won't run with a Two-Servers installation. 
+
+Default value : EMPTY
 
 ### chatServerUrl
 URL to access Chat Server
