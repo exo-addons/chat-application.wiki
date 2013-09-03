@@ -2,39 +2,153 @@ eXo Chat can be configured with properties file or system properties.
 
 ## Available Properties
 
-  ### servicesImplementation
+### servicesImplementation
 2 possible services implementations : **mongo** or **jcr** (jcr implementation is available as demo mode only, it can't be used in Production)
-Default value : mongo
-  ### dbServerType
-If using MongoDB, you can use **mongo** db or an **embed**
-Default value : mongo
-  ### dbServerHost
-Host of the DB server.
-Default value : localhost
-  ### dbServerPort
-  ### dbName
-  ### dbAuthentication
-  ### dbUser
-  ### dbPassword
-  ### chatServerBase
-  ### chatServerUrl
-  ### chatPortalPage
-  ### chatIntervalChat
-  ### chatIntervalSession
-  ### chatIntervalStatus
-  ### chatIntervalNotif
-  ### chatIntervalUsers
-  ### chatPassPhrase
-  ### chatCronNotifCleanup
-  ### publicMode
-  ### publicAdminGroup
-  ### teamAdminGroup
-  ### weemoKey
-  ### chatTokenValidity
-  ### chatReadDays
-  ### chatReadTotalJson
-  ### chatReadTotalTxt
-  ### mailHost
-  ### mailPort
-  ### mailUser
-  ### mailPassword
+
+Default value : _mongo_
+
+### dbServerType
+If using MongoDB, you can set **mongo** db or an **embed**
+
+Default value : _mongo_
+
+### dbServerHost
+Host of DB server.
+
+Default value : _localhost_
+
+### dbServerPort
+Port of DB server.
+
+Default value : _27017_
+
+### dbName
+Name of the Chat database in Mongo
+
+Default value : _chat_
+
+### dbAuthentication
+Is authentication needed?
+
+Default value : _false_
+
+### dbUser
+If authentication, database username
+
+Default value : EMPTY
+
+### dbPassword
+If authentication, database password
+
+Default value : EMPTY
+
+### chatServerBase
+Base URL of the Chat Server. Chat server can run on a dedicated server.
+
+Default value : _http://127.0.0.1:8080_
+
+### chatServerUrl
+URL to access Chat Server
+
+Default value : _/chatServer_
+
+### chatPortalPage
+Page where is installed eXo Chat
+
+Default value : _/portal/intranet/chat_
+
+### chatIntervalChat
+Interval to refresh Chat messages in milliseconds
+
+Default value : _3000_ 
+
+### chatIntervalSession
+Interval to keep Chat session alive in milliseconds
+
+Default value : _60000_
+
+### chatIntervalStatus
+Interval to refresh User status in milliseconds
+
+Default value : _15000_
+
+### chatIntervalNotif
+Interval to refresh Notifications in the main menu in milliseconds
+
+Default value : _3000_
+
+### chatIntervalUsers
+Interval to refresh Users list in milliseconds
+
+Default value : _5000_
+
+### chatPassPhrase
+Secret passphrase to access Rest services
+
+Default value : _chat_
+
+### chatCronNotifCleanup
+Cron job value to clean read notifications
+
+Default value : _0 0/60 * * * ?_
+
+### publicMode
+Public mode allows to have unauthenticated discussions in the Chat with a Support team
+
+Default value : _false_
+
+### publicAdminGroup
+eXo group who will answer to Public discussions
+
+Default value : _/platform/administrators_
+
+### teamAdminGroup
+eXo group who can create Teams
+
+Default value : _/platform/administrators_
+
+### weemoKey
+Weemo gives access to Video conferencing and screen sharing features. A key is needed.
+If empty, Video conferencing is deactivated.
+
+Default value : EMPTY
+
+### chatTokenValidity
+Time after which a token won't be valid. A use will then be considered _offline_
+
+Default value : _25000_
+
+### chatReadDays
+When getting message from a room. How many days in the past should we go.
+
+Default value : _30_
+
+### chatReadTotalJson
+How many messages can we get in the Chat room?
+
+Default value : _200_
+
+### chatReadTotalTxt
+How many messages can we export in the Chat room?
+
+Default value : _2000_
+
+### mailHost
+For report support in Meeting notes, Host of the SMTP Mail Server.
+
+Default value : _smtp.gmail.com_
+
+### mailPort
+Port of SMTP Mail Server
+
+Default value : _587_
+
+### mailUser
+User used for SMTP Authentication
+
+Default value : _exo_
+
+### mailPassword
+Password used for SMTP Authentication
+
+Default value : EMPTY
