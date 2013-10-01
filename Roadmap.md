@@ -1,12 +1,10 @@
 ## 1.0
-* Meeting session (chat and save meeting discussion to wiki)
-* Space view (limited to current space)
+* Only feedbacks and small improvement
 
-## 0.9
-* Quick Actions (create an event, create a task, DnD files)
-
-## 0.8
+## Next 0.8
 * Rooms Management
+* Quick Actions (create an event, create a task, DnD files)
+* Meeting session (chat and save meeting discussion to wiki)
 
 ## Next 0.7
 * Compatible with eXo Platform 4
