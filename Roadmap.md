@@ -1,12 +1,15 @@
 ## 1.0
-* Only feedbacks and small improvement
+* Only feedbacks and small improvements
 
-## Next 0.8
+## 0.9
+* Mini Chat popup
+
+## current 0.8 : (released on Nov. 12 2013)
 * Rooms Management
 * Quick Actions (create an event, create a task, DnD files)
 * Meeting session (chat and save meeting discussion to wiki)
 
-## Next 0.7
+## 0.7
 * Compatible with eXo Platform 4
 * New eXo Platform 4 Design
 * Video Conferencing and Screen Sharing thru Weemo Integration
