@@ -36,6 +36,7 @@ From the chat extension, copy the chat.properties to tomcat/conf:
      cp /<your-download-folder>/chat.properties conf/
 
 Edit chat.properties and add weemo key according to yours:
+
      weemoKey=YOUR_KEY_HERE
 
 
