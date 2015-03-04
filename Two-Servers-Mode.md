@@ -37,7 +37,7 @@ then configure your chat.properties file like :
     dbAuthentication=false
     dbUser=admin
     dbPassword=pass
-    chatServerUrl=http://localhost:8888/chatServer
+    chatServerBase=http://localhost:8888
     chatPortalPage=/portal/intranet/chat
     chatIntervalNotif=3000
     chatIntervalChat=3000
